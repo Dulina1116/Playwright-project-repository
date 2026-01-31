@@ -92,15 +92,8 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log("|================================================|");
-  console.log("|  🚀 MOCK SERVER RUNNING!                       |");
-  console.log("|================================================|");
-  console.log("|  URL: http://localhost:" + PORT + "                  |");
-  console.log("|                                                |");
-  console.log("|  This server mocks the language conversion     |");
-  console.log("|  application using your actual test data.      |");
-  console.log("|                                                |");
-  console.log("|  Keep this terminal OPEN.                      |");
-  console.log("|  Run tests in a NEW terminal.                  |");
-  console.log("|================================================|");
+  
+  console.log("MOCK SERVER RUNNING!");
+  
+  
 });
