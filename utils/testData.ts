@@ -27,7 +27,7 @@ export const positiveTestCases: TestCase[] = [
     whatIsCovered: "• Daily usage\n• Present tense\n• S (≤30 characters)",
   },
   {
-    tcId: "Neg_Fun_0002",
+    tcId: "Pos_Fun_0002",
     testCaseName: "Simple greeting",
     inputLengthType: "S",
     input: "oyaata hari lassanayi",
