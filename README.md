@@ -6,8 +6,8 @@ Playwright-based UI automation testing for Singlish/Thanglish to Sinhala/Tamil l
 
 This project implements **34 comprehensive test cases** for a language conversion web application:
 
-- ✅ **24 Positive Test Cases** - Expected to PASS
-- ❌ **10 Negative Test Cases** - Expected to FAIL (due to system limitations)
+- ✅ **24 Positive Test Cases** 
+- ❌ **10 Negative Test Cases**
 
 All test cases are mapped to the Excel test case template (Appendix 2) for easy tracking and analysis.
 
